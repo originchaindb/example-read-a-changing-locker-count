@@ -1,0 +1,17 @@
+[
+  {
+    "id": "East",
+    "opened": 22,
+    "returned": 19
+  },
+  {
+    "id": "West",
+    "opened": 15,
+    "returned": 15
+  },
+  {
+    "id": "North",
+    "opened": 18,
+    "returned": 12
+  }
+]
