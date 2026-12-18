@@ -1,6 +1,6 @@
 # Read a changing locker count
 
-**Water parks** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3002) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#read-a-changing-locker-count)
+**Water parks** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3002)
 
 **How many locker keys are out?** At closing time the desk needs to know how many keys are still with visitors. Daily checkout counts alone would sound much too high.
 
